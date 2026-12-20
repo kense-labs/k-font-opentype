@@ -1,6 +1,6 @@
 # k-font-opentype
 
-K1282 · 高级排版表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1282 · 高级排版表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 OpenType GSUB/GPOS 高级排版表运行器，按连字开关合并 `fi`/`fl` 字形对并累计水平步进宽度。
 
@@ -11,7 +11,7 @@ OpenType GSUB/GPOS 高级排版表运行器，按连字开关合并 `fi`/`fl` �
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_opentype;`：
 
 ```sh
-k add kense-labs/k-font-opentype --version "^0.1.0"
+k add kense-labs/k-font-opentype --version "^0.1.1"
 k lock
 k audit
 ```

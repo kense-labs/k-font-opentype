@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `c4b4fd029c25fc6aa76f0bbf3a6dabe98769b786`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `be89e802701266a0b23a8948e511eb405dd3f6af`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为OpenType GSUB/GPOS 高级排版表运行器，按连字开关合并 `fi`/`fl` 字形对并累计水平步进宽度。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 6 个，为假的有 10 个。
 - 输入边界为文本序列、连字特性标志与默认步进宽组合共 36 组 OpenType 排版验证。
-- 契约文件 SHA-256 为 `a75d14250c55314f4320f4e13c5de3eb9989811e820a90b3960c1e65a271e11d`。
+- 契约文件 SHA-256 为 `827dfabcfc87a5919aacb5bdd27c89308cd5c49498e9fd07f68f778fecc9cc45`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if enable_liga && core::is_ligature(run, i) {` 改为 `    if false {` 后，第 11 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if enable_liga && font_opentype_core::is_ligature(run, i) {` 改为 `    if false {` 后，第 11 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 
