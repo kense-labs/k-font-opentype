@@ -1,7 +1,7 @@
 namespace font_opentype;
 
 import std;
-import .internal.core;
+import .internal.font_opentype_core;
 
 struct RunLayout {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn layout_run(run: const u8[:], base_adv: i64, enable_liga: bool) -> RunLayout {
     var ligas:  i64 = 0;
     var i:      i64 = 0;
     while i < run.len {
-        if enable_liga && core::is_ligature(run, i) {
+        if enable_liga && font_opentype_core::is_ligature(run, i) {
             glyphs += 1;
             ligas += 1;
             i += 2;

@@ -2,7 +2,7 @@
   "scope": "OpenType GSUB/GPOS 高级排版表运行器，按连字开关合并 `fi`/`fl` 字形对并累计水平步进宽度。",
   "domain": "文本序列、连字特性标志与默认步进宽组合共 36 组 OpenType 排版验证。",
   "mutant": [
-    "    if enable_liga && core::is_ligature(run, i) {",
+    "    if enable_liga && font_opentype_core::is_ligature(run, i) {",
     "    if false {"
   ]
 }

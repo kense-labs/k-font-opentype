@@ -1,4 +1,4 @@
-namespace core;
+namespace font_opentype_core;
 
 fn is_ligature(s: const u8[:], i: i64) -> bool {
     if i + 1 >= s.len { return false; }
