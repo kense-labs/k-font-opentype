@@ -11,13 +11,13 @@ struct RunLayout {
     advance:     i64  = 0,
 }
 
-fn opentype_diagnostic(rc: i64) -> const u8[:] {
+inline fn opentype_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_advance_or_empty_run"; }
     return "unknown_error";
 }
 
-fn layout_run(run: const u8[:], base_adv: i64, enable_liga: bool) -> RunLayout {
+inline fn layout_run(run: const u8[:], base_adv: i64, enable_liga: bool) -> RunLayout {
     if run.len == 0 || base_adv <= 0 {
         return RunLayout { ok: false, rc: 1, .. };
     }
